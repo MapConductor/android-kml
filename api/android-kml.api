@@ -61,8 +61,8 @@ public final class com.mapconductor.kml.KMLFeature {
 }
 public final class com.mapconductor.kml.KMLFeatureComposeKt {
   public static final androidx.compose.runtime.ProvidableCompositionLocal<com.mapconductor.core.OverlayCollectorInterface<com.mapconductor.kml.KMLFeatureState>> getLocalKMLFeatureCollector();
-  public static final void KMLFeature(com.mapconductor.compose.MapViewScope, com.mapconductor.kml.KMLFeatureState, androidx.compose.runtime.Composer, int);
-  public static final void KMLFeatures(com.mapconductor.compose.MapViewScope, java.util.List<com.mapconductor.kml.KMLFeatureState>, androidx.compose.runtime.Composer, int);
+  public static final void KMLFeature(com.mapconductor.core.map.MapViewScope, com.mapconductor.kml.KMLFeatureState, androidx.compose.runtime.Composer, int);
+  public static final void KMLFeatures(com.mapconductor.core.map.MapViewScope, java.util.List<com.mapconductor.kml.KMLFeatureState>, androidx.compose.runtime.Composer, int);
 }
 public final class com.mapconductor.kml.KMLFeatureFingerPrint {
   public com.mapconductor.kml.KMLFeatureFingerPrint(int, int, int, int, int);
@@ -189,7 +189,7 @@ public final class com.mapconductor.kml.KMLHitTester {
 public final class com.mapconductor.kml.KMLHitTester$Companion {
 }
 public final class com.mapconductor.kml.KMLLayerKt {
-  public static final void KMLLayer(com.mapconductor.compose.MapViewScope, com.mapconductor.kml.KMLLayerState, java.util.List<com.mapconductor.kml.KMLFeature>, int, boolean, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, androidx.compose.runtime.Composer, int, int);
+  public static final void KMLLayer(com.mapconductor.core.map.MapViewScope, com.mapconductor.kml.KMLLayerState, java.util.List<com.mapconductor.kml.KMLFeature>, int, boolean, kotlin.jvm.functions.Function2<? super androidx.compose.runtime.Composer, ? super java.lang.Integer, kotlin.Unit>, androidx.compose.runtime.Composer, int, int);
 }
 public final class com.mapconductor.kml.KMLLayerState {
   public com.mapconductor.kml.KMLLayerState(float, int, int, float, float, boolean, int, int, com.mapconductor.kml.KMLStyleProviderInterface, kotlin.jvm.functions.Function0<kotlin.Unit>, kotlin.jvm.functions.Function1<? super java.lang.Throwable, kotlin.Unit>, kotlin.jvm.functions.Function2<? super com.mapconductor.kml.KMLFeature, ? super com.mapconductor.core.features.GeoPoint, kotlin.Unit>);
